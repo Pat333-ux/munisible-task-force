@@ -1,177 +1,249 @@
-# Accountability Framework  
-## Munisible Task Force  
-### New World Order DAO  
-### Red Ouroboros Governance Insignia  
-### Chief Executive Officer: Pat Tarwater Jr.
+Accountability Framework
 
----
+Repository / Initiative: Munisible Task Force (Indiana Municipal Task Force on Housing & Partner Network)
 
-## I. Purpose of the Accountability Framework
-This framework establishes the mechanisms, oversight structures, and corrective pathways that ensure all Munisible Task Force (MTF) operations remain ethical, transparent, and aligned with DAO‑anchored governance.  
-It defines how actions are reviewed, how misconduct is addressed, and how integrity is preserved across all municipal oversight functions.
+Organization: New World Order Health and Wellbeing Ministries DAO, LLC (New World Order DAO / New World Order Health & Wellbeing)
 
-See: **[Governance Charter](ca://s?q=Draft_governance_charter)**
+Governance Insignia: Red Ouroboros Governance Insignia
 
----
+Chief Executive Officer & Primary Author: Pat Tarwater Jr.
 
-## II. Accountability Principles
+Primary Ethereum Wallet Anchor: 0cad6a0d-1462-47eb-853e-17521d57322e
+
+Primary Jurisdiction Context: Vigo County & West Central Indiana (Area 7)
+
+Last Updated: November 27, 2026
+
+I. Purpose of the Accountability Framework
+
+This framework establishes the mechanisms, oversight structures, and corrective pathways that ensure all Munisible Task Force (MTF) operations remain ethical, transparent, and aligned with DAO-anchored governance.
+
+It defines how actions are reviewed, how misconduct is addressed, and how integrity is preserved across all municipal oversight functions—including housing referral workflows, partner coordination, and public-benefit operations in Vigo County and West Central Indiana (Area 7).
+
+See: Governance Charter
+
+II. Accountability Principles
+
 All accountability actions must adhere to the following principles:
 
-- **Transparency** — All operations must be observable, documented, and reviewable.  
-- **Integrity** — Evidence, reports, and decisions must remain accurate and unaltered.  
-- **Non‑Punitive Oversight** — Accountability is corrective, not coercive.  
-- **Wellbeing Priority** — All reviews must consider trauma‑prevention and civil protections.  
-- **DAO Anchoring** — All findings must be anchored to the authorship registry for integrity.
+Transparency — All operations must be observable, documented, and reviewable.
 
-See: **[Code of Ethics](ca://s?q=Write_code_of_ethics)**
+Integrity — Evidence, reports, and decisions must remain accurate and unaltered.
 
----
+Non-Punitive Oversight — Accountability is corrective, not coercive.
 
-## III. Oversight Structure
-Accountability is executed through a multi‑layered governance structure:
+Wellbeing Priority — All reviews must consider trauma-prevention and civil protections.
 
-### 1. Executive Authority  
-- Final decision‑making power  
-- Approves corrective actions  
-- Anchors findings to DAO ledger  
+DAO Anchoring — All findings must be anchored to the authorship registry for integrity.
 
-### 2. Oversight & Accountability Division  
-- Conducts audits  
-- Reviews misconduct  
-- Issues findings and recommendations  
+See: Code of Ethics
 
-### 3. Operational Command  
-- Implements corrective actions  
-- Ensures SOP compliance  
-- Provides operational logs  
+III. Oversight Structure
 
-### 4. Intelligence & Documentation Unit  
-- Validates evidence  
-- Maintains case files  
-- Supports investigations  
+Accountability is executed through a multi-layered governance structure:
 
-### 5. Wellbeing & Civil Protections Unit  
-- Ensures rights and trauma‑prevention  
-- Reviews wellbeing impacts  
-- Flags civil rights concerns  
+Executive Authority
 
-See: **[Governance Structure](ca://s?q=Describe_governance_structure)**
+Final decision-making power
 
----
+Approves corrective actions
 
-## IV. Accountability Processes
+Anchors findings to DAO ledger
+
+Oversight & Accountability Division
+
+Conducts audits
+
+Reviews misconduct
+
+Issues findings and recommendations
+
+Operational Command
+
+Implements corrective actions
+
+Ensures SOP compliance
+
+Provides operational logs
+
+Intelligence & Documentation Unit
+
+Validates evidence
+
+Maintains case files
+
+Supports investigations
+
+Wellbeing & Civil Protections Unit
+
+Ensures rights and trauma-prevention
+
+Reviews wellbeing impacts
+
+Flags civil rights concerns
+
+See: Governance Structure
+
+IV. Accountability Processes
+
 The MTF uses a structured, auditable process for all reviews:
 
-### A. Detection  
-Issues may be identified through:  
-- Telemetry anomalies  
-- Evidence inconsistencies  
-- Field reports  
-- Community feedback  
-- Rights or wellbeing concerns  
+A. Detection
 
-See: **[Telemetry Config](ca://s?q=Explain_telemetry_config)**
+Issues may be identified through:
 
-### B. Verification  
-Oversight verifies:  
-- Accuracy of documentation  
-- Chain‑of‑custody integrity  
-- Compliance with doctrine  
-- Wellbeing and rights impacts  
+Telemetry anomalies
 
-See: **[Evidence Handling](ca://s?q=Explain_evidence_handling)**
+Evidence inconsistencies
 
-### C. Classification  
-Issues are classified as:  
-- Documentation Error  
-- Procedural Deviation  
-- Ethical Concern  
-- Rights Impact  
-- Systemic Risk  
+Field reports
 
-### D. Corrective Action  
-Corrective actions may include:  
-- Revision of documentation  
-- SOP updates  
-- Additional training  
-- Escalation to Executive Authority  
-- DAO‑anchored corrective directive  
+Community feedback
 
-### E. Closure  
-A case is closed only when:  
-- All corrections are complete  
-- Oversight verifies compliance  
-- DAO ledger entry is finalized  
+Rights or wellbeing concerns
 
----
+See: Telemetry Config
 
-## V. Misconduct Review Protocol
-Misconduct is defined as any action that violates:  
-- Ethical standards  
-- Operational doctrine  
-- Civil rights protections  
-- Documentation integrity  
-- DAO authorship requirements  
+B. Verification
 
-Misconduct reviews must be:  
-- Neutral  
-- Evidence‑based  
-- Trauma‑informed  
-- Fully documented  
+Oversight verifies:
 
-See: **[Civil Rights Protections](ca://s?q=Describe_civil_rights_protections)**
+Accuracy of documentation
 
----
+Chain-of-custody integrity
 
-## VI. Transparency Requirements
-The MTF must maintain:  
-- Public summaries of oversight activity  
-- Annual transparency reports  
-- Community feedback channels  
-- DAO‑anchored integrity logs  
+Compliance with doctrine
 
-See: **[Transparency Report Template](ca://s?q=Generate_transparency_report_template)**
+Wellbeing and rights impacts
 
----
+See: Evidence Handling
 
-## VII. Corrective Action Hierarchy
+C. Classification
+
+Issues are classified as:
+
+Documentation Error
+
+Procedural Deviation
+
+Ethical Concern
+
+Rights Impact
+
+Systemic Risk
+
+D. Corrective Action
+
+Corrective actions may include:
+
+Revision of documentation
+
+SOP updates
+
+Additional training
+
+Escalation to Executive Authority
+
+DAO-anchored corrective directive
+
+E. Closure
+
+A case is closed only when:
+
+All corrections are complete
+
+Oversight verifies compliance
+
+DAO ledger entry is finalized
+
+V. Misconduct Review Protocol
+
+Misconduct is defined as any action that violates:
+
+Ethical standards
+
+Operational doctrine
+
+Civil rights protections
+
+Documentation integrity
+
+DAO authorship requirements
+
+Misconduct reviews must be:
+
+Neutral
+
+Evidence-based
+
+Trauma-informed
+
+Fully documented
+
+See: Civil Rights Protections
+
+VI. Transparency Requirements
+
+The MTF must maintain:
+
+Public summaries of oversight activity
+
+Annual transparency reports
+
+Community feedback channels
+
+DAO-anchored integrity logs
+
+See: Transparency Report Template
+
+VII. Corrective Action Hierarchy
+
 Corrective actions follow a structured hierarchy:
 
-1. **Informational Correction** — Minor documentation or procedural fix  
-2. **Operational Correction** — SOP or workflow adjustment  
-3. **Ethical Correction** — Conduct review and retraining  
-4. **Rights Correction** — Civil protections intervention  
-5. **Systemic Correction** — Structural or governance update  
-6. **Executive Directive** — DAO‑anchored sovereign correction  
+Informational Correction — Minor documentation or procedural fix
 
----
+Operational Correction — SOP or workflow adjustment
 
-## VIII. DAO‑Anchored Integrity
-All accountability actions must be:  
-- Logged  
-- Hashed  
-- Anchored  
-- Immutable  
+Ethical Correction — Conduct review and retraining
 
-This ensures tamper‑proof authorship and federal‑grade integrity.
+Rights Correction — Civil protections intervention
 
-See: **[Blockchain Integrity Log](ca://s?q=Explain_blockchain_integrity_log)**
+Systemic Correction — Structural or governance update
 
----
+Executive Directive — DAO-anchored sovereign correction
 
-## IX. Amendment Protocol
-This framework may only be amended through:  
-- Executive approval  
-- DAO ledger anchoring  
-- Manifest update  
+VIII. DAO-Anchored Integrity
 
-See: **[Repository Manifest](ca://s?q=Explain_repository_manifest)**
+All accountability actions must be:
 
----
+Logged
 
-## Certification of Authorship
-This Accountability Framework is authored by:  
-**Pat Tarwater Jr., Chief Executive Officer, New World Order DAO**  
-Anchored to Ethereum Wallet: **0cad6a0d‑1462‑47eb‑853e‑17521d57322e**
+Hashed
 
----
+Anchored
+
+Immutable
+
+This ensures tamper-proof authorship and federal-grade integrity.
+
+See: Blockchain Integrity Log
+
+IX. Amendment Protocol
+
+This framework may only be amended through:
+
+Executive approval
+
+DAO ledger anchoring
+
+Manifest update
+
+See: Repository Manifest
+
+Certification of Authorship
+
+This Accountability Framework is authored by:
+
+Pat Tarwater Jr., Chief Executive Officer, New World Order Health and Wellbeing Ministries DAO, LLC
+
+Anchored to Ethereum Wallet: 0cad6a0d-1462-47eb-853e-17521d57322e
