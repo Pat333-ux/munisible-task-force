@@ -1,211 +1,224 @@
-# Civil Rights Protections  
-## Beast System 3.0  
-## Munisible Task Force  
-### New World Order DAO  
-### Red Ouroboros Governance Insignia  
-### Chief Executive Officer: Pat Tarwater Jr.
+================================================================================
+                        CIVIL RIGHTS PROTECTIONS
+                            BEAST SYSTEM 3.0
+                            MUNICIPAL TASK FORCE
+           NEW WORLD ORDER HEALTH AND WELLBEING MINISTRIES DAO LLC
+                    RED OUROBOROS GOVERNANCE INSIGNIA
+================================================================================
+Chief Executive Officer & Governing Officer: Pat Tarwater Jr.
+Entity: New World Order Health and Wellbeing Ministries DAO LLC (Wyoming)
+Jurisdiction: Terre Haute, Vigo County, Indiana
+Contact Direct Line: (812) 326-4047
+Email: newworldorderdao@gmail.com
+GitHub Architecture: Pat333-ux (New-World-Order-Llc)
+Classification Standard: SAIA Class S (Tier 0 Deterministic Governance)
 
----
+I. PURPOSE
+--------------------------------------------------------------------------------
+This document establishes the non-negotiable civil rights protections that
+govern all operations of the Municipal Task Force (MTF), the Family First
+Government Program, and Beast System 3.0 across Terre Haute, Vigo County,
+Indiana.
 
-## I. Purpose
-This document establishes the **civil rights protections** that govern all operations of the Munisible Task Force (MTF) and Beast System 3.0.  
-These protections are **non‑negotiable**, **constitutionally grounded**, and **DAO‑anchored**, forming the ethical and legal perimeter of the entire system.
+These protections are constitutionally grounded, prevention-first, and
+DAO-anchored, forming the ethical, technical, and operational perimeter of the
+entire system.
 
-See: **[Legal Basis](ca://s?q=Describe_legal_basis)**
+See Protocol: Legal Basis & Statutory Governance Standards
 
----
+II. FOUNDATIONAL CIVIL RIGHTS PRINCIPLES
+--------------------------------------------------------------------------------
+All MTF and Beast System 3.0 operations must uphold:
+- Dignity — Every individual is treated as a full human being with inherent
+  worth and human rights.
+- Equality — No discrimination based on housing status, income, wealth,
+  disability, family structure, identity, or circumstance.
+- Autonomy — Individuals retain full personal agency; no coercion, force, or
+  compulsion is permitted.
+- Due Process — All documentation, notices, and actions must respect
+  constitutional protections and procedural fairness.
+- Transparency — Individuals have the right to know what non-confidential or
+  applicable information is documented about them.
+- Safety — Emotional, physical, psychological, and household safety must be
+  protected at all times, prioritizing prevention over crisis reaction.
 
-## II. Foundational Civil Rights Principles
-All MTF operations must uphold:
+See Protocol: Safety Protocols & Dignity-First Doctrine
 
-- **Dignity** — Every individual is treated as a full human being with inherent worth.  
-- **Equality** — No discrimination based on status, wealth, housing, identity, or circumstance.  
-- **Autonomy** — Individuals retain full agency; no coercion is permitted.  
-- **Due Process** — All documentation and actions must respect constitutional protections.  
-- **Transparency** — Individuals have the right to know what is documented about them.  
-- **Safety** — Emotional, physical, and psychological wellbeing must be protected at all times.
-
-See: **[Safety Protocols](ca://s?q=Describe_safety_protocols)**
-
----
-
-## III. Constitutional Anchors
-
-### A. First Amendment
+III. CONSTITUTIONAL ANCHORS
+--------------------------------------------------------------------------------
+A. First Amendment
 Protects:
-- Documentation  
-- Expression  
-- Petitioning for redress  
-- Organizational governance  
+- Independent documentation and observation
+- Freedom of speech and expression
+- Petitioning government and officials for redress of grievances
+- Lawful organizational governance and civic association
+MTF must never interfere with lawful speech, peaceful expression, public
+petitioning, or civic activity.
 
-MTF must not interfere with speech, expression, or peaceful activity.
+B. Fourth Amendment
+Protects against:
+- Unreasonable searches or seizures
+- Intrusive surveillance or unwarranted data collection
+MTF may only collect voluntary, contextual, and non-coercive information
+necessary to fulfill documented wellbeing, support, or oversight functions.
 
-### B. Fourth Amendment
-Prohibits:
-- Intrusive data collection  
-- Surveillance  
-- Searches or seizures  
-
-MTF may only collect **non‑coercive, voluntary, and contextual** information.
-
-### C. Fifth & Fourteenth Amendments
+C. Fifth & Fourteenth Amendments
 Guarantee:
-- Due process  
-- Equal protection  
-- Non‑discrimination  
+- Due process of law
+- Equal protection under the law
+- Non-discrimination and fair treatment
+These protections apply regardless of housing status, income level, disability,
+benefit status, or identity.
 
-These protections apply **regardless of housing status, income, or identity**.
-
-### D. Eighth Amendment
+D. Eighth Amendment
 Prohibits:
-- Cruel or degrading treatment  
-- Punitive or coercive actions  
+- Cruel, degrading, or inhumane treatment
+- Punitive or coercive sanctions
+MTF and Beast System 3.0 are structurally non-punitive and prohibited from
+imposing punishment, humiliation, or coercive enforcement.
 
-MTF is structurally incapable of punitive behavior.
+See Protocol: Incident Escalation & Constitutional Alignment
 
-See: **[Incident Escalation](ca://s?q=Explain_incident_escalation)**
+IV. PROHIBITED ACTIONS
+--------------------------------------------------------------------------------
+The Municipal Task Force and Beast System 3.0 are strictly and structurally
+prohibited from:
+- Arrests or law enforcement detentions
+- Searches or seizures of property or persons
+- Covert or intrusive surveillance
+- Coercive, deceptive, or intimidating questioning
+- Punitive actions, fines, or sanctions
+- Threats, intimidation, or harassment
+- Discriminatory treatment or profiling
+- Retaliation of any kind against individuals, witnesses, or reporters
 
----
+These prohibitions are hard-coded into operational doctrine and cannot be
+overridden by any unit, automated workflow, or authority.
 
-## IV. Prohibited Actions
-The MTF is legally and structurally prohibited from:
+V. RIGHTS-IMPACT DETECTION PROTOCOLS
+--------------------------------------------------------------------------------
+Beast System 3.0 and MTF workflows must continuously monitor and detect:
+- Discriminatory behavior or unequal treatment
+- Coercive municipal, institutional, or administrative actions
+- Violations of privacy or unauthorized data exposure
+- Violations of personal dignity or household stability
+- Due process or procedural fairness concerns
+- Emotional, psychological, or developmental harm
+- Unsafe, uninhabitable, or degrading conditions
 
-- Arrests  
-- Detentions  
-- Searches  
-- Seizures  
-- Surveillance  
-- Coercive questioning  
-- Punitive actions  
-- Threats or intimidation  
-- Discriminatory treatment  
-- Retaliation of any kind  
+Any detected rights-impact indicator triggers an automatic documentation and
+escalation workflow.
 
-These prohibitions cannot be overridden by any unit or authority.
+See Protocol: Intel Framework & EventBus Detection Engine
 
----
+VI. RIGHTS-PROTECTION DURING ENGAGEMENT
+--------------------------------------------------------------------------------
+A. Engagement Standards
+Operatives and representatives must:
+- Use respectful, calm, neutral, and non-adversarial language
+- Maintain a non-threatening posture and respect physical space
+- Respect personal, household, and caretaker boundaries
+- Avoid leading, loaded, or coercive questions
+- Allow individuals adequate time to respond, decline, or seek support
 
-## V. Rights‑Impact Detection Protocols
-The system must continuously detect:
+B. Documentation Standards
+All case records and logs must:
+- Be factual, objective, and neutral in tone
+- Separate direct observations from interpretations or opinions
+- Include accurate timestamps, locations, and operational context
+- Protect privacy, PII boundaries, and individual dignity
 
-- Discriminatory behavior  
-- Coercive municipal actions  
-- Violations of privacy  
-- Violations of dignity  
-- Due process concerns  
-- Emotional or psychological harm  
-- Unsafe or degrading conditions  
+See Protocol: Case File Template & PII Pseudonymization Standards
 
-Any detected rights‑impact triggers **automatic escalation**.
+VII. RIGHTS-PROTECTION IN DATA HANDLING
+--------------------------------------------------------------------------------
+A. Privacy & Minimization Requirements
+Collected data must be:
+- Minimal and strictly scoped to the stated support or oversight purpose
+- Contextual and accurate
+- Non-intrusive and privacy-preserving
+- Rights-respecting, utilizing PII scrubbing and pseudonymization where
+  applicable
 
-See: **[Intel Framework](ca://s?q=Explain_intel_framework)**
+B. Integrity & Ledger Requirements
+Relevant records and verification anchors must be:
+- Hash-verified (such as SHA-256 integrity checks)
+- DAO-anchored where designated
+- Auditable, immutable in log history, and traceable
 
----
+C. Access Restrictions
+Only authorized units and role-verified personnel may access specific data
+domains under least-privilege controls.
 
-## VI. Rights‑Protection During Engagement
+See Protocol: Municipal Data Map & PII Scrubber Architecture
 
-### A. Engagement Standards
-Agents must:
-- Use respectful, neutral language  
-- Maintain non‑threatening posture  
-- Respect personal boundaries  
-- Avoid leading or coercive questions  
-- Allow individuals time to respond  
+VIII. WELLBEING AS A PROTECTED CIVIL RIGHT
+--------------------------------------------------------------------------------
+New World Order Health and Wellbeing Ministries DAO LLC recognizes wellbeing as
+a foundational, protected civil right, encompassing:
+- Emotional safety and psychological stability
+- Physical safety and household preservation
+- Trauma-prevention and early non-punitive intervention
+- Freedom from discrimination and stigma
+- Respectful, dignified treatment
+- Meaningful access to support, advocacy, and resources
 
-### B. Documentation Standards
-Documentation must:
-- Be factual and neutral  
-- Avoid assumptions or interpretations  
-- Include timestamps and context  
-- Protect privacy and dignity  
+Wellbeing and safety indicators override operational convenience or
+administrative expediency.
 
-See: **[Case File Template](ca://s?q=Generate_case_file_template)**
+See Protocol: Victim Support & Family First Program Protocols
 
----
+IX. CIVIL RIGHTS ESCALATION FRAMEWORK
+--------------------------------------------------------------------------------
+Confirmed or suspected rights-impact indicators automatically route to
+documentation-based escalation tiers:
+- L2 — Rights-Impact Event (Formal rights documentation & review)
+- L3 — Misconduct Event (Accountability & institutional misconduct record)
+- L4 — Systemic Risk (Broader municipal, county, or agency pattern review)
+- L5 — Federal Escalation (Federal oversight or judicial record preparation)
 
-## VII. Rights‑Protection in Data Handling
+Escalation across Beast System 3.0 is evidence- and documentation-driven, not
+coercive or enforcement-driven.
 
-### A. Privacy Requirements
-Data must be:
-- Minimal  
-- Contextual  
-- Non‑intrusive  
-- Rights‑respecting  
+See Protocol: Reporting Workflows & Incident Escalation Matrix
 
-### B. Integrity Requirements
-All data must be:
-- Hash‑verified  
-- DAO‑anchored  
-- Immutable  
-- Traceable  
+X. OVERSIGHT & ACCOUNTABILITY
+--------------------------------------------------------------------------------
+Oversight functions must:
+- Review all rights-impact events and escalation records
+- Verify adherence to ethical, dignity, and civil rights standards
+- Identify recurring misconduct, neglect, or systemic patterns
+- Recommend concrete corrective or preventive actions
+- Notify Executive Authority when executive review or ruling is required
 
-### C. Access Restrictions
-Only authorized units may access specific domains.
+Executive Authority (Chief Executive Officer & Governing Officer) reviews
+determinations and anchors final rulings or governance actions to the DAO
+ledger.
 
-See: **[Municipal Data Map](ca://s?q=Describe_municipal_data_map)**
+See Protocol: Accountability Framework & Oversight Audit Engine
 
----
+XI. AMENDMENT PROTOCOL
+--------------------------------------------------------------------------------
+This Civil Rights Protections doctrine may only be amended through:
+1. Executive approval by the Chief Executive Officer & Governing Officer
+2. DAO ledger anchoring
+3. Integrity chain and hash log update
+4. Repository and governance manifest update
 
-## VIII. Wellbeing as a Civil Right
-The MTF recognizes **wellbeing** as a protected civil right, including:
+See Protocol: Repository Manifest & Digital Constitution Engine
 
-- Emotional safety  
-- Physical safety  
-- Trauma‑prevention  
-- Non‑discrimination  
-- Respectful treatment  
-- Access to support  
+================================================================================
+                          CERTIFICATION OF AUTHORSHIP
+================================================================================
+This Civil Rights Protections doctrine is authored and certified by:
 
-Wellbeing indicators override operational convenience.
+Pat Tarwater Jr., Chief Executive Officer & Governing Officer
+New World Order Health and Wellbeing Ministries DAO LLC
+Municipal Task Force / Family First Government Program / Beast System 3.0
+Terre Haute, Vigo County, Indiana
+Phone: (812) 326-4047 | Email: newworldorderdao@gmail.com
+GitHub: Pat333-ux
 
-See: **[Victim Support Protocols](ca://s?q=Write_victim_support_protocols)**
-
----
-
-## IX. Civil Rights Escalation Framework
-Rights‑impact indicators automatically escalate to:
-
-- **L2** — Rights‑Impact Event  
-- **L3** — Misconduct Event  
-- **L4** — Systemic Risk  
-- **L5** — Federal Escalation  
-
-Escalation is **documentation‑based**, not enforcement‑based.
-
-See: **[Reporting Workflows](ca://s?q=Explain_reporting_workflows)**
-
----
-
-## X. Oversight & Accountability
-Oversight must:
-
-- Review all rights‑impact events  
-- Verify ethical compliance  
-- Identify misconduct patterns  
-- Recommend corrective actions  
-- Notify Executive Authority when required  
-
-Executive Authority must anchor all rulings to the DAO ledger.
-
-See: **[Accountability Framework](ca://s?q=Explain_accountability_framework)**
-
----
-
-## XI. Amendment Protocol
-This Civil Rights Protections document may only be amended through:
-
-1. Executive approval  
-2. DAO ledger anchoring  
-3. Integrity chain update  
-4. Manifest update  
-
-See: **[Repository Manifest](ca://s?q=Explain_repository_manifest)**
-
----
-
-## Certification of Authorship
-This Civil Rights Protections doctrine is authored by:  
-**Pat Tarwater Jr., Chief Executive Officer, New World Order DAO**  
-Anchored to Ethereum Wallet: **0cad6a0d‑1462‑47eb‑853e‑17521d57322e**
-
----
+Anchored to Ethereum Wallet / Cryptographic Anchor: 
+0cad6a0d-1462-47eb-853e-17521d57322e
+================================================================================
